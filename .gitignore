@@ -1,0 +1,14 @@
+*.olean
+*.olean.server
+*.olean.private
+*.ilean
+*.ir
+*.lock
+*.extra308.sha
+/build-logs/
+/mathlib/
+/grh-port302/
+/lean-4.33.1-linux/
+/port_artifacts305.json
+__pycache__/
+*.pyc

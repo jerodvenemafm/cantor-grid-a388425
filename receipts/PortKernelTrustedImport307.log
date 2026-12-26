@@ -1,0 +1,5 @@
+loading full declarations/proofs, no IR or elaborator extensions, 13261 registered module paths
+loaded 11363 modules
+Normal trusted-library import: checking the new adapter term, not replaying all 11361 imported module proofs.
+kernel inferred adapter type: CantorGridReduction.PrimitiveInteriorNonvanishing
+KERNEL VERIFIED: published GRH yields local primitive nonvanishing

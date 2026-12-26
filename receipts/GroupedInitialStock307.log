@@ -1,0 +1,1 @@
+'CantorGrid.grouped_initial_stock_refined307' depends on axioms: [propext, Classical.choice, Quot.sound]

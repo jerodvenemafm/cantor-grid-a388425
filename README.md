@@ -2,8 +2,6 @@
 
 A reproducible Lean formalization of the [Cantor-grid conjecture on Left to Solve](https://lefttosolve.com/p/oeis-a388425). This is an **independently reviewable local result**, not an official Left to Solve acceptance or an independently refereed publication.
 
-**Repository publication:** source files and receipts are being added in the subsequent verified commit. The local proof was checked on 26 December 2026.
-
 ## Exact statement
 
 For every positive integer `m`, some positive integer `n` has exactly `2*m` of the points `i/n` (`0 ≤ i ≤ n`) in the middle-third Cantor set. In Lean, with the exact original `A368558` definition:
@@ -18,7 +16,7 @@ The local source proof of this statement from primitive Dirichlet L-function non
 
 On 26 December 2026, Lean 4.33.1 checked the local GRH-conditional theorem from source. All 168 primality certificate blocks, 147 initial stock blocks, 18 group assemblies, small-count coverage and residue witnesses compiled. The exact official and local definitions and the conclusion were compared and found identical; the kernel also checked the final proof term against the official target using the pinned external GRH library. The four direct theorem dependencies' recorded Lean axiom summaries contain only `propext`, `Classical.choice`, and `Quot.sound`.
 
-This uses the ordinary trust in imported compiled Lean dependencies; it does **not** claim to have replayed the external GRH library from source. An independent source rebuild and separate full dependency audit are welcome. See [verification receipt](receipts/A388425-verification-receipt309.md), [conditional theorem check](receipts/ActualGroupedConditionalMain307.log), [exact statement comparison](receipts/CompareOfficial309.log), [axiom summaries](receipts/AuditExactAxioms309.log), and [exact kernel check](receipts/PortKernelFinal308.log). The recorded result is a checked proof term; the additional direct exhaustive axiom traversal and declaration-registration receipt were pending when the files were saved.
+This uses the ordinary trust in imported compiled Lean dependencies; it does **not** claim to have replayed the external GRH library from source. An independent source rebuild and separate full dependency audit are welcome. See [verification receipt](receipts/A388425-verification-receipt309.md), [conditional theorem check](receipts/ActualGroupedConditionalMain307.log), [exact statement comparison](receipts/CompareOfficial309.log), [axiom summaries](receipts/AuditExactAxioms309.log), and [exact kernel check](receipts/PortKernelFinal308.log). The recorded result is a checked proof term; the additional direct exhaustive axiom traversal and declaration-registration receipt were pending when the files were saved. The optional additional audit was interrupted by a temporary workspace reset. No further registration receipt is claimed.
 
 The proof is multi-module (1,271 local modules) and its external GRH dependency is not accepted by the current Left to Solve checker. This project makes the result available for a maintainers' reproducibility review. No assertion of official solving credit is made.
 

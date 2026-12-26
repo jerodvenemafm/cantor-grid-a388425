@@ -1,0 +1,4 @@
+'CantorGrid.cantor_from_primitive_GRH_and_large_certificates304' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CantorGrid.cantor_from_GRH_and_large_certificates304' depends on axioms: [propext, Classical.choice, Quot.sound]

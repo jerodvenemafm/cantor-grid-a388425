@@ -1,0 +1,5 @@
+CantorGrid.actual_grouped_main_from_primitive_GRH307: #[propext, Classical.choice, Quot.sound]
+CantorGridReduction.primitive_from_full_nonvanishing305: #[propext, Classical.choice, Quot.sound]
+LFunction_ne_zero_of_half_lt_re: #[propext, Classical.choice, Quot.sound]
+New.grh: #[propext, Classical.choice, Quot.sound]
+All four independently checked dependency summaries contain only standard permitted axioms.

@@ -1,0 +1,6 @@
+loading 13537 registered artifact paths, with full proof declarations and no IR/extensions
+loaded 12566 modules (normal trusted library import; no source replay)
+KERNEL VERIFIED: exact official/local A368558 definitions coincide
+Official statement metadata read only; upstream placeholder was not imported or used
+target type: forall (m : Nat), (LE.le.{0} Nat instLENat (OfNat.ofNat.{0} Nat 1 (instOfNatNat 1)) m) -> (Exists.{1} Nat (fun (n : Nat) => And (LE.le.{0} Nat instLENat (OfNat.ofNat.{0} Nat 1 (instOfNatNat 1)) n) (Eq.{1} Nat (OMA.S_oeis_a388425.A368558 n) (HMul.hMul.{0, 0, 0} Nat Nat Nat (instHMul.{0} Nat instMulNat) (OfNat.ofNat.{0} Nat 2 (instOfNatNat 2)) m))))
+KERNEL VERIFIED: proof type definitionally equals the exact OMA target

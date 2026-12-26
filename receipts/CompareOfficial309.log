@@ -1,0 +1,5 @@
+official and local A368558 raw type equal: true
+official and local A368558 raw definition equal: true
+official theorem type: forall (m : Nat), (LE.le.{0} Nat instLENat (OfNat.ofNat.{0} Nat 1 (instOfNatNat 1)) m) -> (Exists.{1} Nat (fun (n : Nat) => And (LE.le.{0} Nat instLENat (OfNat.ofNat.{0} Nat 1 (instOfNatNat 1)) n) (Eq.{1} Nat (OMA.S_oeis_a388425.A368558 n) (HMul.hMul.{0, 0, 0} Nat Nat Nat (instHMul.{0} Nat instMulNat) (OfNat.ofNat.{0} Nat 2 (instOfNatNat 2)) m))))
+conditional premise: CantorGridReduction.PrimitiveInteriorNonvanishing
+conditional conclusion exactly equals the official target type: true

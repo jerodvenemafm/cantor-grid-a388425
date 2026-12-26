@@ -1,0 +1,25 @@
+import CertifiedStockBlock006
+import CertifiedStockBlock007
+import CertifiedStockBlock008
+import CertifiedStockBlock009
+import CertifiedStockBlock010
+import CertifiedStockBlock011
+import CertifiedStockBlock012
+import CertifiedStockBlock013
+import StockWidths
+import StockSupportLiteral
+namespace CantorGridReduction
+set_option maxRecDepth 1000000
+set_option maxHeartbeats 0
+set_option linter.unusedSimpArgs false
+def stockGroup307_00Rows : List PreparedStockRow := certifiedStockBlock006 ++ certifiedStockBlock007 ++ certifiedStockBlock008 ++ certifiedStockBlock009 ++ certifiedStockBlock010 ++ certifiedStockBlock011 ++ certifiedStockBlock012 ++ certifiedStockBlock013
+def stockGroup307_00Weights : List Nat := stockGroup307_00Rows.map (fun a=>(a.row.A-1)/6)
+theorem stockGroup307_00OK : extOK 0x1e2138b188538450edbd67678ddac90844c4fe68a434d614eb17168a9f23b9bd601c230c07b8bcd60b415aa9f8fba8bee7ebe4ea9d659e34a8 stockGroup307_00Weights=true := by decide +kernel
+theorem stockGroup307_00End : extWidth 0x1e2138b188538450edbd67678ddac90844c4fe68a434d614eb17168a9f23b9bd601c230c07b8bcd60b415aa9f8fba8bee7ebe4ea9d659e34a8 stockGroup307_00Weights=0x1eb570b9a1b94cd3dc40ac7a4daf21b90ce2a565284f8dffddd91a8fa9f8483ce0071e009d89fc5842d9bab43ea08f971610f65032ca2f8e75fa5ecb07aaba25a6ccaa4e3e2480a29796d25c7d91f9b35c167a34438e39ecb4b5b4ae2991abaee3c39ec564e2d5077deb2842d2c1ca82bcd014983d37864186cde92272f2706510a2b6407f81e6d8ae8082ed7706f03fe4a4375f829fc601ff97d := by decide +kernel
+theorem stockGroup307_00Support : (stockGroup307_00Rows.reverse.map PreparedStockRow.support).flatten=stockSupportLiteral013 ++ stockSupportLiteral012 ++ stockSupportLiteral011 ++ stockSupportLiteral010 ++ stockSupportLiteral009 ++ stockSupportLiteral008 ++ stockSupportLiteral007 ++ stockSupportLiteral006 := by decide +kernel
+theorem stockGroup307_00Cover (vs:List Nat) (h:Covers vs 6221 0x1e2138b188538450edbd67678ddac90844c4fe68a434d614eb17168a9f23b9bd601c230c07b8bcd60b415aa9f8fba8bee7ebe4ea9d659e34a8) : Covers ((stockGroup307_00Rows.reverse.map (fun a=>(a.row.A-1)/6))++vs) 6221 0x1eb570b9a1b94cd3dc40ac7a4daf21b90ce2a565284f8dffddd91a8fa9f8483ce0071e009d89fc5842d9bab43ea08f971610f65032ca2f8e75fa5ecb07aaba25a6ccaa4e3e2480a29796d25c7d91f9b35c167a34438e39ecb4b5b4ae2991abaee3c39ec564e2d5077deb2842d2c1ca82bcd014983d37864186cde92272f2706510a2b6407f81e6d8ae8082ed7706f03fe4a4375f829fc601ff97d := by
+  have hh:=cover_ext_list h stockGroup307_00Weights stockGroup307_00OK
+  rw [stockGroup307_00End] at hh
+  simpa only [stockGroup307_00Weights,List.map_reverse] using hh
+end CantorGridReduction
+#print axioms CantorGridReduction.stockGroup307_00Cover

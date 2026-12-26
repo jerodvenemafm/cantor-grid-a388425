@@ -1,0 +1,18 @@
+Cantor-grid proof (OEIS A388425)
+
+The original formal problem statement is credited to @max-otc, in the
+Apache-2.0 licensed Left to Solve repository:
+https://github.com/lefttosolve2/open-math-agents/blob/main/statements/oeis-a388425.lean
+
+P5Support.lean retains the original credit and incorporates the periodic-grid
+lemma and dependencies from @jh005479-sudo's Apache-2.0 licensed work:
+https://github.com/lefttosolve2/open-math-agents/pull/161828
+P5Support.lean modifies and extracts material from that contribution; the
+subsequent construction, certificates, and composition are additional work.
+
+The final composition uses the external, separately published GRH Lean proof
+by lsernau and its compatibility port by @joseantoniovegaruiz2. The GRH proof
+is not redistributed here or claimed as a new discovery in this project.
+Pinned port: https://github.com/joseantoniovegaruiz2/grh-lean-port/tree/3e4b40fce0ef7898713a3440a26baa744e3b7cee
+
+No output in this repository is an official Left to Solve acceptance receipt.

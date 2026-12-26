@@ -1,0 +1,2 @@
+'CantorGrid.guarded_packet_supply' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CantorGrid.guarded_cantor_from_state' depends on axioms: [propext, Classical.choice, Quot.sound]
